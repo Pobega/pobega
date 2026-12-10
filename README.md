@@ -1,7 +1,7 @@
 ### Projects
-- [toluca-recomp](https://github.com/Pobega/toluca-recomp) - Clean-room static recompiler and native Linux / OpenGL ES 3.0 runtime for *Silent Hill 2* (PC) on Linux desktop and PortMaster ARM64 handhelds
-- [gnome-shell-indicator-mullvad](https://github.com/Pobega/gnome-shell-extension-mullvad-indicator) - Indicator icon that displays MullvadVPN connection status (install at [extensions.gnome.org](https://extensions.gnome.org/extension/3560/mullvad-indicator/))
-- [com.fightcade.Fightcade](https://github.com/flathub/com.fightcade.Fightcade) - Flatpak for [Fightcade](https://www.fightcade.com/), a service to play arcade games online (install at [Flathub.org](https://flathub.org/apps/details/com.fightcade.Fightcade))
+- [Slotlike](https://github.com/Pobega/nextui-slotlike-pak) - a tactile, diegetic launcher for retro handhelds running NextUI that turns your game library into a physical shelf of 1:1 cartridges, jewel cases, and animated console decks.
+- [Mullvad Indicator for Gnome 3](https://github.com/Pobega/gnome-shell-extension-mullvad-indicator) - Indicator icon that displays MullvadVPN connection status (install at [extensions.gnome.org](https://extensions.gnome.org/extension/3560/mullvad-indicator/))
+- [Fightcade Flatpak](https://github.com/flathub/com.fightcade.Fightcade) - Flatpak for [Fightcade](https://www.fightcade.com/), a service to play arcade games online (install at [Flathub.org](https://flathub.org/apps/details/com.fightcade.Fightcade))
 
 ### NextUI Handheld Ecosystem
 - [nextui-parallel-n64-pak](https://github.com/Pobega/nextui-parallel-n64-pak) - Nintendo 64 (ParaLLEl N64) GLES3 libretro emulator pak
